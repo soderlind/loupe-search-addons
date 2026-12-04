@@ -2,7 +2,7 @@
 Contributors: PerS
 Tags: search, add-ons, updates, loupe
 Requires at least: 7.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.3
 Stable tag: 0.2.0
 License: GPL-2.0-or-later
